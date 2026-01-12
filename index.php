@@ -336,7 +336,7 @@
 
         <div class="login">
             <a href="NewCostumer.php">
-                <button class="login-btn">RENT NOW</button>
+                <button class="login-btn">LOGIN</button>
             </a>
         </div>
     </header>
@@ -396,7 +396,7 @@
             <br>
             <div>
                 <br><br>
-                <h2 style="font-size: 40px; font-weight: 200;">Founded by Mr. Mark Levin Limpante, Ms. Czarina Mae Viray, and Mr. Patrick Saato ✨</h2>
+                <h2 style="font-size: 40px; font-weight: 200;">Founded by Mr. Mark Levin Limpante ✨</h2>
                 <p style="font-family: 'Nunito Sans', sans-serif; font-weight: 150; color: #222;"><b>Van Go</b> was born from a passion to give you convenient and budget-friendly transportation solutions.</p>
                 <p style="font-family: 'Nunito Sans', sans-serif; font-weight: 150; color: #222;">With years of experience sa transport at logistics industry, 
                    alam namin how important ang safety, on-time delivery, at customer satisfaction.</p>
@@ -472,4 +472,5 @@
         });
     </script>
 </body>
+
 </html>
